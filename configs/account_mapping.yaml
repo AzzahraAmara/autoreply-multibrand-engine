@@ -1,0 +1,16 @@
+accounts:
+  ACCOUNT_ID_BRAND_1: brand_1
+  ACCOUNT_ID_BRAND_2: brand_2
+  ACCOUNT_ID_BRAND_3: brand_3
+
+handles:
+  brand_1: "@brand_1"
+  brand_2: "@brand_2"
+  brand_3: "@brand_3"
+
+aliases:
+  brand_1: [brand_1]
+  brand_2: [brand_2]
+  brand_3: [brand_3]
+
+brand_hierarchy: {}

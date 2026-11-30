@@ -1,0 +1,55 @@
+brand_id: brand_2
+level_brand: BRAND_2
+
+instagram:
+  ig_user_id: ACCOUNT_ID_BRAND_2
+  long_access_token: REPLACE_WITH_ACCESS_TOKEN
+
+check_comment:
+  enabled: false
+
+rag:
+  faq_path: brands/brand_2/rag/faq.json
+  chroma_faq_path: brands/brand_2/rag/chroma_faq
+  pk_path: brands/brand_2/rag/pk.json
+  chroma_pk_path: brands/brand_2/rag/chroma_pk
+
+database_sync:
+  faq:
+    enabled: false
+    query: ""
+  pk:
+    enabled: false
+    query: ""
+
+website_sync:
+  enabled: false
+  base_url: https://example.com
+  max_depth: 3
+  max_pages: 50
+
+limits:
+  type: unlimited
+
+product_catalog_overrides:
+  discontinued_notes: []
+  discontinued_line_notes: []
+  extra_active_products: []
+  replacement_notes: {}
+  product_aliases: []
+
+model:
+  name: gemini-2.0-flash
+  temperature: 0.2
+
+metadata:
+  db_brand_name: BRAND_2
+  db_group: BRAND_2_GROUP
+  branch_code: DEMO
+  display_name: Brand 2
+  is_baby_product: false
+  greetings:
+    default: Kak
+  closing_statement:
+    - Salam sehat
+  quiz_keywords: []

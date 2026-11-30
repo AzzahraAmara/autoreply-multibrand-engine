@@ -1,0 +1,15 @@
+.env
+**/.env
+.venv
+venv
+venv-test
+__pycache__
+.git
+.vscode
+archive
+AR
+credential*.json
+service-account*.json
+brands/*/rag/*.json
+!brands/*/rag/*.example.json
+brands/*/rag/chroma*

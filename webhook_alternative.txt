@@ -1,0 +1,14 @@
+Webhook setup
+
+1. Run the application on port 5000.
+2. For local testing, expose the app through an approved HTTPS tunnel.
+3. In the authorized Meta app settings, set the callback URL to:
+   https://<your-approved-host>/webhook
+4. Set the same private value for WEBHOOK_VERIFY_TOKEN in the local
+   environment and the app settings' verify-token field.
+5. Subscribe to the webhook fields required by the configured integration.
+
+The local endpoint is http://localhost:5000/webhook. Meta must be able to reach
+the public HTTPS callback for verification and event delivery. Keep access
+tokens, verify-token values, tunnel URLs, and production endpoints out of this
+file and source control.

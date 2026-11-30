@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+venv-test/
+
+# Local settings and credentials
+.env
+**/.env
+!.env.example
+!**/.env.example
+credential*.json
+service-account*.json
+**/credentials*.json
+
+# Private and generated content
+archive/
+AR/
+.vscode/
+brands/*/rag/*.json
+!brands/*/rag/*.example.json
+brands/*/rag/chroma*/
+*.log
